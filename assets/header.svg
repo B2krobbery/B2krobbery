@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#58e1ff"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="798" height="138" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="24" cy="22" r="5" fill="#ff5f56"/>
+  <circle cx="42" cy="22" r="5" fill="#ffbd2e"/>
+  <circle cx="60" cy="22" r="5" fill="#27c93f"/>
+  <text x="776" y="26" text-anchor="end"
+        font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace"
+        font-size="11.5" fill="#6e7681">~/visal — hyprland</text>
+  <text x="400" y="74" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace"
+        font-size="40" font-weight="700" letter-spacing="1.5" fill="#f0f6fc">
+    Hey, I'm <tspan fill="url(#accent)">Visal Vijay</tspan>
+  </text>
+  <line x1="230" y1="93" x2="570" y2="93" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <text x="400" y="118" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace"
+        font-size="13.5" font-weight="500" letter-spacing="2.4" fill="#9da7b3">
+    LINUX &#8226; HYPRLAND &#8226; WAYBAR &#8226; WEB DEV &#8226; OPEN SOURCE &#8226; 3D DESIGN
+  </text>
+</svg>

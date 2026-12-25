@@ -8,13 +8,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: generate-snake
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4   # ← updated to v4 (recommended in 2025+)
+        uses: actions/checkout@v4
 
       - name: Generate snake animation
         uses: Platane/snk@v3
@@ -22,13 +26,10 @@ jobs:
           github_user_name: B2krobbery
           outputs: |
             dist/github-contribution-grid-snake.svg
-            # Optional extras (uncomment what you want):
-            # dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            # dist/github-contribution-grid-snake.gif
-            # dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9&color_background=#aaaaaa
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Deploy to output branch
-        uses: crazy-max/ghaction-github-pages@v4   # ← updated to v4 (latest stable)
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist

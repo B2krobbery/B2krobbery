@@ -1,133 +1,106 @@
-
 <p align="center">
   <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="400" alt="Hyprland vibes"/>
 </p>
 
-<h1 align="center">Hey, I'm Visal Vijay 👋</h1>
-
 <p align="center">
-  ELC (Electrical & Computer Engineering) student from
-  <b>Kollam, Kerala, India</b> 🇮🇳
+  <img src="./assets/header.svg" width="800" alt="Hey, I'm Visal Vijay" />
 </p>
 
 <p align="center">
-  Linux • Hyprland • Waybar • Web Development • Open Source • 3D Design
+  ELC (Electrical &amp; Computer Engineering) student from <b>Kollam, Kerala, India</b> 🇮🇳
 </p>
 
----
+<p><img src="./assets/section-about.svg" width="800" alt="About Me" /></p>
 
-## About Me
-
-- Arch Linux + Hyprland enthusiast and daily user
-- Waybar contributor — PRs, bug fixes, and feature enhancements
-- Passionate about Linux ricing and the Wayland ecosystem
-- Interested in modern web development and responsive UI design
-- Learning C++ and Rust to build low-level system tools
+- Arch Linux + Hyprland daily user and enthusiast
+- Open-source contributor to [Hyprland](https://github.com/hyprwm/Hyprland/pulls?q=author%3AB2krobbery) and [Waybar](https://github.com/Alexays/Waybar/pulls?q=author%3AB2krobbery) — PRs, bug fixes, and feature enhancements
+- Focused on Linux ricing, the Wayland ecosystem, and clean UI design
+- Currently learning **C++** and **Rust** for low-level system tools
 - Creating practical 3D models with Blender and Fusion 360
 
----
+<p><img src="./assets/section-skills.svg" width="800" alt="Technical Skills" /></p>
 
-## Technical Skills
+| Area | Tools &amp; Technologies |
+| :--- | :--- |
+| **Web Development** | HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, Vercel, GitHub Pages, DNS |
+| **Linux &amp; Open Source** | Arch Linux, Hyprland, Wayland, Waybar, Ricing &amp; Shell Customization, Git, GitHub |
+| **Programming** | Python, JavaScript, TypeScript *(Learning: C++, Rust)* |
+| **3D Design** | Blender, Fusion 360, 3D Modeling |
 
-### Web Development
-- HTML, CSS, JavaScript, TypeScript
-- React, Vite, Tailwind CSS
-- Responsive Web Design
-- UI/UX Implementation
-- Scroll Animations & Interactive Interfaces
-- Vercel & GitHub Pages Deployment
-- Domain & DNS Configuration
+<p><img src="./assets/section-building.svg" width="800" alt="What I'm Building" /></p>
 
-### Linux & Open Source
-- Arch Linux
-- Hyprland & Wayland
-- Waybar
-- Linux Ricing & Shell Customization
-- Git & GitHub
-- Open-Source Contributions
-
-### Programming
-- Python
-- JavaScript & TypeScript
-- Currently Learning: C++ and Rust
-
-### 3D Design
-- Blender
-- Fusion 360
-- 3D Modeling
-
----
-
-## What I'm Building
-
-- Custom Hyprland configurations and detailed ricing setups
-- Clean, productive Arch Linux dotfiles and workflows
-- Open-source contributions focused on Waybar and Hyprland
-- Responsive websites and interactive web interfaces
-- Exploring frontend animations and modern UI development
+- Custom Hyprland configurations, Waybar setups, and Arch Linux dotfiles
+- Open-source contributions to Waybar and Hyprland
+- Responsive websites, interactive interfaces, and frontend animations
 - Flood-resilient housing designs for Kerala using 3D modeling
 
----
-
-## GitHub Stats
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api?username=B2krobbery&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&include_all_commits=true"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=B2krobbery&show_icons=true&theme=radical&hide_border=true&hide_rank=true&include_all_commits=true"
-    alt="GitHub Stats"
-  />
-</picture>
+<p><img src="./assets/section-stats.svg" width="800" alt="GitHub Stats" /></p>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=B2krobbery&theme=radical&hide_border=true"
-    alt="Contribution Streak"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=B2krobbery&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&include_all_commits=true"
+    />
+    <img
+      height="165"
+      src="https://github-readme-stats.vercel.app/api?username=B2krobbery&show_icons=true&theme=default&hide_border=true&hide_rank=true&include_all_commits=true"
+      alt="GitHub Stats"
+    />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=B2krobbery&layout=compact&theme=github_dark&hide_border=true"
+    />
+    <img
+      height="165"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=B2krobbery&layout=compact&theme=default&hide_border=true"
+      alt="Top Languages"
+    />
+  </picture>
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=B2krobbery&layout=compact&theme=radical"
-    alt="Top Languages"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://streak-stats.demolab.com?user=B2krobbery&theme=github-dark-blue&hide_border=true"
+    />
+    <img
+      src="https://streak-stats.demolab.com?user=B2krobbery&theme=default&hide_border=true"
+      alt="Contribution Streak"
+    />
+  </picture>
 </p>
 
----
-
-## Contribution Snake
+<p><img src="./assets/section-snake.svg" width="800" alt="Contribution Snake" /></p>
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/B2krobbery/B2krobbery/output/github-contribution-grid-snake.svg"
-    alt="Contribution Snake"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/B2krobbery/B2krobbery/output/github-contribution-grid-snake-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/B2krobbery/B2krobbery/output/github-contribution-grid-snake.svg"
+      alt="Contribution Snake"
+    />
+  </picture>
 </p>
 
----
-
-## Links
+<p><img src="./assets/section-links.svg" width="800" alt="Links" /></p>
 
 <p align="center">
-  <a href="https://github.com/B2krobbery">GitHub</a> •
-  <a href="https://www.instructables.com/member/visalvijay83/">Instructables Portfolio</a> •
-  <a href="https://github.com/B2krobbery/hyprland-dotfiles">Hyprland Dotfiles</a> •
-  <a href="https://github.com/B2krobbery/waybar-config">Waybar Config</a>
+  <a href="https://github.com/B2krobbery/hyprland-dotfiles">Hyprland Dotfiles</a> &nbsp;•&nbsp;
+  <a href="https://github.com/B2krobbery/waybar-config">Waybar Config</a> &nbsp;•&nbsp;
+  <a href="https://www.instructables.com/member/visalvijay83/">Instructables Portfolio</a>
 </p>
 
----
+<p><img src="./assets/section-collab.svg" width="800" alt="Open to Collaboration" /></p>
 
-## Open to Collaboration
+<p align="center">
+  Interested in collaborating on Linux &amp; open-source projects, Hyprland/Waybar/Wayland development, frontend web builds, automation, and 3D modeling.
+</p>
 
-Interested in collaborating on:
-
-- Linux and open-source projects
-- Hyprland, Waybar, and Wayland development
-- Web development and frontend UI projects
-- Linux customization and automation
-- 3D modeling and engineering projects
-
-Always learning, building, and experimenting.
+<p align="center"><sub><i>Always learning, building, and experimenting.</i></sub></p>

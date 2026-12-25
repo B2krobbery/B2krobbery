@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="44" viewBox="0 0 800 44">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#58e1ff"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="798" height="42" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="4" height="42" rx="2" fill="url(#accent)"/>
+  <text x="20" y="27"
+        font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace"
+        font-size="14" font-weight="600" fill="#58e1ff">03</text>
+  <text x="48" y="27"
+        font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace"
+        font-size="17" font-weight="700" letter-spacing="0.8" fill="#f0f6fc">What I'm Building</text>
+</svg>
